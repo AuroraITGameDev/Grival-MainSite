@@ -1,0 +1,130 @@
+@import "tailwindcss";
+@theme {
+  --color-WHITE1: #FFFFFF;
+  --color-WHITE2: #F7F7F7;
+  --color-WHITE3: #efefef;
+
+  --color-BLUE1: #BED7FF;
+  --color-BLUE2: #4C6794;
+  --color-BLUE3: #005DC0;
+  --color-BLUE4: #161d26;
+
+  --color-PURPLE1: #B9ADFA;
+}
+:root {
+  font-family: "Montserrat", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  color-scheme: light;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+}
+* {
+  margin: 0;
+}
+body {
+  min-width: 400px;
+  min-height: 100vh;
+
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 400;
+}
+button {
+  color: var(--color-WHITE1);
+  background-color: var(--color-BLUE3);
+  border-radius: 12px;
+  padding: 12px 24px;
+  border: none;
+
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 400;
+}
+h1 {
+  font-size: 60px;
+  line-height: 68px;
+  font-weight: 700;
+}
+h2 {
+  font-size: 40px;
+  line-height: 48px;
+  font-weight: 700;
+}
+h3 {
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 400;
+}
+h4 {
+  font-size: 24px;
+  line-height: 28px;
+  font-weight: 600;
+}
+h5 {
+  font-size: 20px;
+  line-height: 24px;
+  font-weight: 500;
+}
+p, a {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: 500;
+}
+label {
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 500;
+}
+@media (max-width: 768px) {
+  button {
+    border-radius: 8px;
+    padding: 8px 12px;
+
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 400;
+  }
+  h1 {
+    font-size: 24px;
+    line-height: 28px;
+    font-weight: 600;
+  }
+  h2 {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 700;
+  }
+  h3 {
+    font-size: 14px;
+    line-height: 20px;
+    font-weight: 400;
+  }
+  h4 {
+    font-size: 20px;
+    line-height: 24px;
+    font-weight: 600;
+  }
+  h5 {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 500;
+  }
+  p, a {
+    font-size: 12px;
+    line-height: 16px;
+    font-weight: 500;
+  }
+  label {
+    font-size: 8px;
+    line-height: 12px;
+    font-weight: 500;
+  }
+}
